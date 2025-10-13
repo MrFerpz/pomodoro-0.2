@@ -10,9 +10,15 @@ function FightPage({updateStats, updateCoins, coins}) {
     // const [output, setOutput] = useState("");
     const [isTimerComplete, setIsTimerComplete] = useState(false);
     const [coinGain, setCoinGain] = useState(0);
+    const [toastTime, setToastTime] = useState(false);
 
         function onComplete() {
-            setIsTimerComplete(true)
+            setIsTimerComplete(true);
+        }
+
+        function closeCompletionCard() {
+            setIsTimerComplete(false);
+            setToastTime(true);
         }
 
     //   async function submitPrompt() {
@@ -40,12 +46,19 @@ function FightPage({updateStats, updateCoins, coins}) {
             {isTimerComplete ? (
                 <div className={styles.completionCardBackground}>
                         <div className={styles.completionCard}>
-                            <div className={styles.cancelBtn} onClick={() => setIsTimerComplete(false)}>{Icons.cross}</div>
+                            <div className={styles.cancelBtn} onClick={closeCompletionCard}>{Icons.cross}</div>
                             <div className={styles.title}>Mission Summary</div>
                             {/* <div>{output}</div> */}
                             <div>Jenkins has successfully returned from his mission. He managed to slay <b>7</b> monsters, gained <b>24</b> XP, and brought home <b>{coinGain}</b> coins. Result!</div>                        </div>
                 </div>
             ) : (<></>) }
+
+            {toastTime && (
+                <a href="/achievements" className={styles.achievementToastCard} onAnimationEnd={() => setToastTime(false)}>
+                    <div>{Icons.trophy}</div>
+                    <div className={styles.achievementText}>ACHIEVEMENT UNLOCKED</div>
+                </a>
+            )}
         </div>
     )
 }
