@@ -3,9 +3,11 @@ import Achievement from "../../components/Achievement/Achievement"
 import { Link } from "react-router-dom"
 import Icons from "../../components/Icons"
 import { useState } from "react"
+import AchievementInfoCard from "../../components/Achievement/AchievementInfoCard"
 
 function AchievementsPage() {
-const [selected, setSelected] = useState("null");
+const [selected, setSelected] = useState(null);
+console.log(selected);
 
 const achievements = [
     { id: 1, title: "First Steps", desc: "Complete your first task.", completed: true },
@@ -40,16 +42,17 @@ const achievements = [
             <div className={styles.achievementsGrid}>
                 {achievements.map(achievement => (
                     <Achievement
-                        key = {a.id}
+                        key = {achievement.id}
                         completed = {achievement.completed}
-                        onClick={() => setSelected(a)}
+                        onClick={() => setSelected(achievement)}
                     />
                 ))}
             </div>
-            {selected ?? (
+            {selected && (
                 <AchievementInfoCard
                     title = {selected.title}
                     desc = {selected.desc}
+                    completed = {selected.completed}
                     onClose={() => setSelected(null)}
                 />
             )}

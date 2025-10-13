@@ -1,0 +1,49 @@
+.card {
+    background-color: rgb(40, 40, 40); 
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; 
+    align-items: flex-start;
+    position: absolute;
+    right: 140px;
+    top: 55%;
+    transform: translateY(-50%);
+    border-radius: 0.75rem; 
+    max-width: 250px;
+    color: #f0f0f0; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4); 
+}
+
+.title {
+    font-size: 1.25rem; 
+    font-weight: 700; 
+    margin-bottom: 4px; 
+}
+
+.desc {
+    font-size: 0.9rem;
+    color: #ccc;
+    line-height: 1.4;
+}
+
+.statusCompleted {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #4CAF50; 
+    margin-top: 4px; 
+}
+
+.statusPending {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #a0a0a0;
+    margin-top: 4px;
+}

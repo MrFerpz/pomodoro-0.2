@@ -20,7 +20,6 @@
     background: linear-gradient(145deg, #00a0a0, #008080);
     opacity: 1;
     box-shadow: 0 0 10px rgba(0, 160, 160, 0.6);
-    transform: scale(1.05);
     color: white;
     animation: unlockPulse 0.5s ease-out;
 }
