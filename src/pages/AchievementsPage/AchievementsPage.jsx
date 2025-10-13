@@ -9,13 +9,13 @@ function AchievementsPage() {
 const [selected, setSelected] = useState(null);
 const [achievements, setAchievements] = useState([
     { id: 1, title: "First Steps", desc: "Complete your first task.", completed: true, isNew: false },
-    { id: 2, title: "Consistency", desc: "Work 3 days in a row.", completed: true, isNew: false },
+    { id: 2, title: "Consistency", desc: "Work 3 days in a row.", completed: false, isNew: false },
     { id: 3, title: "Focus Master", desc: "Finish 10 pomodoros.", completed: false, isNew: false },
     { id: 4, title: "Early Bird", desc: "Log in before 8am.", completed: false, isNew: false },
     { id: 5, title: "Night Owl", desc: "Work after 10pm.", completed: false, isNew: false },
     { id: 6, title: "Weekly Warrior", desc: "Complete all weekly goals.", completed: false, isNew: false },
-    { id: 7, title: "Task Slayer", desc: "Finish 50 pomodoros.", completed: false, isNew: false },
-    { id: 8, title: "Momentum", desc: "Work for 7 consecutive days.", completed: true, isNew: true },
+    { id: 7, title: "Task Slayer", desc: "Finish 50 pomodoros.", completed: true, isNew: true },
+    { id: 8, title: "Momentum", desc: "Work for 7 consecutive days.", completed: false, isNew: false },
     { id: 9, title: "Halfway There", desc: "Reach level 5.", completed: true, isNew: false },
     { id: 10, title: "Perfectionist", desc: "Earn 100% completion in a week.", completed: false, isNew: false },
     { id: 11, title: "Speed Runner", desc: "Complete 5 tasks in one hour.", completed: false, isNew: false },
