@@ -32,13 +32,23 @@
     flex-direction: column;
     justify-content: center;
     gap: 6px;
-    width: 600px;
+    width: 400px;
     z-index: 2;
-    height: 400px;
-    padding: 40px;
+    height: 250px;
+    padding: 0px 20px 20px 20px;
     text-align: center;
-    border-radius: 10%;
+    border-radius: 2rem;
     background-color: rgb(33, 33, 33);
+    box-shadow: 0 4px 15px rgba(0, 128, 128, 0.9), 0 8px 30px rgba(0, 128, 128, 0.2); 
+}
+
+.cancelBtn {
+    position: relative;
+    z-index: 3;
+    color: white;
+    align-self: end;
+    position: relative;
+    bottom: 10px;
 }
 
 .title {

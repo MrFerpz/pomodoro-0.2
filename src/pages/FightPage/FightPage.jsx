@@ -3,32 +3,32 @@ import { Link } from "react-router-dom"
 import Icons from "../../components/Icons"
 import styles from "./FightPage.module.css"
 import { useState } from "react";
-import axios from "axios";
+// import axios from "axios";
 import { MdCancel } from "react-icons/md";
 
 function FightPage({updateStats, updateCoins, coins}) {
-    const [prompt, setPrompt] = useState("");
-    const [output, setOutput] = useState("");
+    // const [prompt, setPrompt] = useState("");
+    // const [output, setOutput] = useState("");
     const [isTimerComplete, setIsTimerComplete] = useState(false);
 
         function onComplete() {
             setIsTimerComplete(true)
         }
 
-      async function submitPrompt() {
-        try {
-            const res = await axios.post("http://localhost:3001/api/generate", {
-                message: "Jenkins has been on a mission. Summarise how it went in under 50 words. Think in the world of a roguelike dungeoncrawler."
-            });
-            const output = res.data.message;
-            console.log(output);
-            setOutput(output);
-        } catch(err) {
-            console.log(err)
-        }
-      }
+    //   async function submitPrompt() {
+    //     try {
+    //         const res = await axios.post("http://localhost:3001/api/generate", {
+    //             message: "Jenkins has been on a mission. Summarise how it went in under 50 words. Think in the world of a roguelike dungeoncrawler."
+    //         });
+    //         const output = res.data.message;
+    //         console.log(output);
+    //         setOutput(output);
+    //     } catch(err) {
+    //         console.log(err)
+    //     }
+    //   }
 
-    submitPrompt();
+    // submitPrompt();
 
     return (
         <div>
@@ -40,10 +40,10 @@ function FightPage({updateStats, updateCoins, coins}) {
             {isTimerComplete ? (
                 <div className={styles.completionCardBackground}>
                         <div className={styles.completionCard}>
+                            <div className={styles.cancelBtn} onClick={() => setIsTimerComplete(false)}>{Icons.cross}</div>
                             <div className={styles.title}>Mission Summary</div>
-                            <div>{output}</div>
-                            <MdCancel className={styles.cancelBtn} onClick={() => setIsTimerComplete(false)}/>
-                        </div>
+                            {/* <div>{output}</div> */}
+                            <div>Jenkins has successfully returned from his mission. He managed to slay <b>7</b> monsters, gained <b>24</b> XP, and brought home <b>12</b> coins. Result!</div>                        </div>
                 </div>
             ) : (<></>) }
         </div>
