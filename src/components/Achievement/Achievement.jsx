@@ -1,9 +1,9 @@
 import styles from "./Achievement.module.css"
 import Icons from "../../components/Icons"
 
-function Achievement() {
+function Achievement( { completed }) {
     return (
-        <div className={styles.achievementObject}>
+        <div className={`${styles.achievementObject} ${completed ? styles.completed : ""}`}>
             <div>{Icons.trophy}</div>
         </div>
     )
