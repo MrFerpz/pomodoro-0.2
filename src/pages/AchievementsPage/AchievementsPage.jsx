@@ -8,30 +8,9 @@ function AchievementsPage() {
         <div>
             <div className={styles.homeButton}><Link to="/">{Icons.home}</Link></div>
         <div className={styles.achievementsGrid}>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
-            <Achievement/>
+            {Array.from({length : 24}).map((_, i) => (
+                <Achievement key={i}/>
+            ))}
             </div>
         </div>
     )
