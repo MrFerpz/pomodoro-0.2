@@ -4,12 +4,12 @@ import Icons from "../../components/Icons"
 import styles from "./FightPage.module.css"
 import { useState } from "react";
 // import axios from "axios";
-import { MdCancel } from "react-icons/md";
 
 function FightPage({updateStats, updateCoins, coins}) {
     // const [prompt, setPrompt] = useState("");
     // const [output, setOutput] = useState("");
     const [isTimerComplete, setIsTimerComplete] = useState(false);
+    const [coinGain, setCoinGain] = useState(0);
 
         function onComplete() {
             setIsTimerComplete(true)
@@ -35,7 +35,7 @@ function FightPage({updateStats, updateCoins, coins}) {
             <div className={styles.homeButton}><Link to="/">{Icons.home}</Link></div>
             <div className={styles.shopButton}><Link to="../shop">{Icons.shop}</Link></div>
             <div className={styles.focusUp}>Send <b>Jenkins</b> on a mission. Focus up!</div>
-            <Timer updateStats={updateStats} updateCoins={updateCoins} coins={coins} onComplete={onComplete}/>
+            <Timer updateStats={updateStats} updateCoins={updateCoins} coins={coins} onComplete={onComplete} onCoinGain={(coinsEarned) => setCoinGain(coinsEarned)}/>
 
             {isTimerComplete ? (
                 <div className={styles.completionCardBackground}>
@@ -43,7 +43,7 @@ function FightPage({updateStats, updateCoins, coins}) {
                             <div className={styles.cancelBtn} onClick={() => setIsTimerComplete(false)}>{Icons.cross}</div>
                             <div className={styles.title}>Mission Summary</div>
                             {/* <div>{output}</div> */}
-                            <div>Jenkins has successfully returned from his mission. He managed to slay <b>7</b> monsters, gained <b>24</b> XP, and brought home <b>12</b> coins. Result!</div>                        </div>
+                            <div>Jenkins has successfully returned from his mission. He managed to slay <b>7</b> monsters, gained <b>24</b> XP, and brought home <b>{coinGain}</b> coins. Result!</div>                        </div>
                 </div>
             ) : (<></>) }
         </div>

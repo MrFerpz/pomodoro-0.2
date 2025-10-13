@@ -4,7 +4,7 @@ import { Slider } from "../../components/ui/slider"
 import styles from "./Timer.module.css"
 import Icons from "../Icons"
 
-function Timer({updateStats, updateCoins, coins, onComplete}) {
+function Timer({updateStats, updateCoins, coins, onComplete, onCoinGain}) {
     const [seconds, setSeconds] = useState(0);
     const [minutes, setMinutes] = useState(25);
     const [isActive, setIsActive] = useState(false);
@@ -20,6 +20,7 @@ function Timer({updateStats, updateCoins, coins, onComplete}) {
                         clearInterval(intervalId);
                         setIsActive(false);
                         let coinGain = Math.round(((value/25) * 10)-1)+ Math.ceil(Math.random()*2);
+                        onCoinGain(coinGain);
                         updateCoins(prevCoins => prevCoins + coinGain);
                         // updateStats(prevStats => 
                         //     ({...prevStats, completions: completions + 1,
