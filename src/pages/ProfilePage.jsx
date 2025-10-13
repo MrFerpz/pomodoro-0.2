@@ -32,22 +32,29 @@ function ProfilePage({stats}) {
         <div>
             <div className={styles.statsGrid}>
             <div className={styles.stat}>
-                <div><b>TOTAL SESSIONS DONE</b></div>
-                <div>{stats.completions}</div>
+                <div className={styles.statTitle}><b>SESSIONS COMPLETED</b></div>
+                {/* <div className={styles.statContent}>{stats.completions}</div> */}
+                <div className={styles.statContent}>62</div>
             </div>
             <div className={styles.stat}>
-                <div><b>TOTAL TIME WORKING</b></div>
-                <div>{calcTotal({stats})}</div>
+                <div className={styles.statTitle}><b>TOTAL TIME WORKED</b></div>
+                <div className={styles.statContent}>28 hours<br/>56 minutes</div>
             </div>
             <div className={styles.stat}>
-                <div><b>AVERAGE SESSION LENGTH</b></div>
-                <div>{calcAverage({stats})}</div>
+                <div className={styles.statTitle}><b>DAILY AVERAGE</b></div>
+                <div className={styles.statContent}>3 hours<br/>37 minutes</div>
             </div>
             <div className={styles.stat}>
-                <div><b>TOTAL COINS EARNED</b></div>
-                <div>{stats.totalCoinsEarned}</div>
+                <div className={styles.statTitle}><b>TOTAL COINS EARNED</b></div>
+                <div className={styles.statContent}>744</div>
+                {/* <div className={styles.statContent}>{stats.totalCoinsEarned}</div> */}
             </div>
-            <div className={styles.homeButton}><Link to="/">{Icons.home}</Link></div>
+                <div className={styles.homeButton}>
+                    <Link to="/">{Icons.home}</Link>
+                </div>
+                <div className={styles.shopButton}>
+                    <Link to="/shop">{Icons.shop}</Link>
+                </div>
             </div>
         </div>
     )
