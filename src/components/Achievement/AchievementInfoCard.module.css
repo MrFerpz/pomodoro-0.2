@@ -1,6 +1,6 @@
 .card {
     background-color: rgb(40, 40, 40); 
-    padding: 16px 20px;
+    padding: 24px 30px;
     display: flex;
     flex-direction: column;
     gap: 8px; 
@@ -10,7 +10,7 @@
     top: 55%;
     transform: translateY(-50%);
     border-radius: 0.75rem; 
-    max-width: 250px;
+    max-width: 300px;
     color: #f0f0f0; 
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4); 
 }

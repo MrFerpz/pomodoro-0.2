@@ -19,6 +19,11 @@
 .completed {
     background: linear-gradient(145deg, #00a0a0, #008080);
     opacity: 1;
-    box-shadow: 0 0 10px rgba(0, 160, 160, 0.6);
     color: white;
+}
+
+.isNew.completed {
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.8), 
+                0 0 40px rgba(0, 255, 255, 0.4),
+                4px 4px black;
 }
