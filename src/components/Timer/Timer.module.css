@@ -1,9 +1,15 @@
 .timeText {
-    font-size: xx-large;
+    font-size: 3rem;
     text-align: center;
     font-weight: bold;
     color: rgb(255, 255, 255);
     margin-bottom: 8px;
+}
+
+.gifContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
 }
 
 .fighting, .pauseFighting {
@@ -18,7 +24,7 @@
 
 .buttonContainer {
     margin-top: 12px;
-    justify-content: space-around;
+    justify-content: center;
 }
 
 .playButton {
@@ -27,8 +33,12 @@
 
 .estimatedLootContainer {
     display: flex;
-    gap: 10px;
+    gap: 8px;
     justify-content: center;
 }
 
+.estimatedCoinNumber {
+    font-size: 1.2;
+    font-weight: bold;
+}
 

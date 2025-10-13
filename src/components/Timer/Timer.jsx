@@ -80,13 +80,15 @@ function Timer({updateStats, updateCoins, coins, onComplete}) {
                 <div className = {styles.estimatedCoinNumber}>{Math.round((value / 25) * 10)-1}-{Math.round((value / 25) * 10)+1}</div>
                 <div className = {styles.coinIcon}>{Icons.coin}</div>
             </div>
-            {isActive ? ( <img className={styles.fighting} src='https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExanJvNnhxNzc1eXczN3RncW53cTIwaHY1eHFkdjRwYnNvMjVoaXRmMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/AHMPR6ASCvZY17KsdB/giphy.gif'></img> ) : (<img src="src/assets/fightingStatic.png" className={styles.pauseFighting}></img>)}
+            <div className={styles.gifContainer}>
+                {isActive ? ( <img className={styles.fighting} src='https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExanJvNnhxNzc1eXczN3RncW53cTIwaHY1eHFkdjRwYnNvMjVoaXRmMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/AHMPR6ASCvZY17KsdB/giphy.gif'></img> ) : (<img src="src/assets/fightingStatic.png" className={styles.pauseFighting}></img>)}
+            </div>
             <HStack className={styles.buttonContainer}>
                 {isActive ? (
                 <Button colorPalette="red" onClick={() => setIsActive(false)}>Pause</Button>) : (
                 <Button colorPalette="teal" className={styles.playButton} onClick={() => setIsActive(true)}>Play</Button>)}
                 <Button onClick={resetTimer}>Reset</Button>
-                <Button onClick={testTimer}>Test</Button>
+                {/* <Button onClick={testTimer}>Test</Button> */}
             </HStack>
         </div>
     )

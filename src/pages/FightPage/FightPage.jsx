@@ -34,7 +34,7 @@ function FightPage({updateStats, updateCoins, coins}) {
         <div>
             <div className={styles.homeButton}><Link to="/">{Icons.home}</Link></div>
             <div className={styles.shopButton}><Link to="../shop">{Icons.shop}</Link></div>
-            <div className={styles.focusUp}>Send <b>Jenkins</b> on a mission (focus up!)</div>
+            <div className={styles.focusUp}>Send <b>Jenkins</b> on a mission. Focus up!</div>
             <Timer updateStats={updateStats} updateCoins={updateCoins} coins={coins} onComplete={onComplete}/>
 
             {isTimerComplete ? (

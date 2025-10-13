@@ -11,6 +11,12 @@
     height: 20px;
 }
 
+.coins {
+    font-size: 2.5rem;
+    color: #FFD700;
+    font-weight: bold;
+}
+
 .balance {
     font-weight: bold;
     text-align: center;
