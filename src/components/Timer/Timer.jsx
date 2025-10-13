@@ -25,7 +25,7 @@ function Timer({updateStats, updateCoins, coins, onComplete}) {
                         //     ({...prevStats, completions: completions + 1,
                         //         sessionRecord: [...prevStats.sessionRecord, value],
                         //         totalCoinsEarned: totalCoinsEarned + coinGain}))
-                        alert(`Good job! You've earned 10 coins. You now have ${coins + 10}. Head to the shop to spend your earnings!`);
+                        // alert(`Good job! You've earned 10 coins. You now have ${coins + 10}. Head to the shop to spend your earnings!`);
                         onComplete();
                     } else {
                         setMinutes(prevMinutes => prevMinutes - 1);
