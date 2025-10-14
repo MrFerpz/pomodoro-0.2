@@ -45,16 +45,34 @@ function FightPage({updateStats, updateCoins, coins}) {
 
             {isTimerComplete ? (
                 <div className={styles.completionCardBackground}>
-                        <div className={styles.completionCard}>
-                            <div className={styles.cancelBtn} onClick={closeCompletionCard}>{Icons.cross}</div>
-                            <div className={styles.title}>Mission Summary</div>
-                            {/* <div>{output}</div> */}
-                            <div>Jenkins has successfully returned from his mission. He managed to slay <b>7</b> monsters, gained <b>24</b> XP, and brought home <b>{coinGain}</b> coins. Result!</div>                        </div>
+                    <div className={styles.completionCard}>
+                        <div className={styles.cancelBtn} onClick={closeCompletionCard}>{Icons.cross}</div>
+                        <div className={styles.title}>Mission Summary</div>
+                        {/* <div>{output}</div> */}
+                        <div className={styles.subtitle}><b>Jenkins</b> has returned from his mission.</div>
+                        <div className={styles.fightResultsContainer}>
+                            <div className={styles.results}>
+                                <div>{Icons.skull}</div>
+                                <div className={styles.monstersNumber}><b>7</b></div>
+                                <div className={styles.resultsText}>monsters slain</div>
+                            </div>
+                            <div className={styles.results}>
+                                <div>{Icons.xp}</div>
+                                <div className={styles.xpNumber}><b>24</b></div>
+                                <div className={styles.resultsText}>XP gained</div>
+                            </div>
+                            <div className={styles.results}>
+                                <div>{Icons.bigCoin}</div>
+                                <div className={styles.coinsNumber}><b>{coinGain}</b></div>
+                                <div className={styles.resultsText}>coins earned</div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             ) : (<></>) }
 
             {toastTime && (
-                <a href="/achievements" className={styles.achievementToastCard} onAnimationEnd={() => setToastTime(false)}>
+                <a href="achievements" className={styles.achievementToastCard} onAnimationEnd={() => setToastTime(false)}>
                     <div>{Icons.trophy}</div>
                     <div className={styles.achievementText}>ACHIEVEMENT UNLOCKED</div>
                 </a>
