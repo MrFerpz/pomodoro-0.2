@@ -88,7 +88,7 @@ function Timer({updateStats, updateCoins, coins, onComplete, onCoinGain}) {
                 {isActive ? (
                 <Button colorPalette="red" onClick={() => setIsActive(false)}>Pause</Button>) : (
                 <Button colorPalette="teal" className={styles.playButton} onClick={() => setIsActive(true)}>Play</Button>)}
-                <Button onClick={testTimer}>Reset</Button>
+                <Button onClick={resetTimer}>Reset</Button>
                 {/* <Button onClick={testTimer}>Test</Button> */}
             </HStack>
         </div>
