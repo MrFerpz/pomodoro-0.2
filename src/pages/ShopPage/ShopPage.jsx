@@ -35,7 +35,7 @@ function ShopPage({coins, updateCoins}) {
                 <Link to="spin" className={styles.shopSpinLink}>
                     <ShopItem title="Spin the Wheel" value="10" iconRef="wheel" onPurchase={() => handlePurchase(10)}/>
                 </Link>
-                <ShopItem title="YouTube break" value="10" iconRef="longBreak" onPurchase={() => handlePurchase(10)}/>
+                <ShopItem title="YouTube break" value="10" iconRef="youtube" onPurchase={() => handlePurchase(10)}/>
                 <ShopItem title="Chess game" value="10" iconRef="chess" onPurchase={() => handlePurchase(10)} />
                 <ShopItem title="Walk" value="10" iconRef="walk" onPurchase={() => handlePurchase(10)}/>
                 <ShopItem title="Fancy coffee" value="30" iconRef="coffee" onPurchase={() => handlePurchase(30)}/>

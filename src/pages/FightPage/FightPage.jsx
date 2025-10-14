@@ -72,10 +72,10 @@ function FightPage({updateStats, updateCoins, coins}) {
             ) : (<></>) }
 
             {toastTime && (
-                <a href="achievements" className={styles.achievementToastCard} onAnimationEnd={() => setToastTime(false)}>
+                <Link to="/achievements" className={styles.achievementToastCard} onAnimationEnd={() => setToastTime(false)}>
                     <div>{Icons.trophy}</div>
                     <div className={styles.achievementText}>ACHIEVEMENT UNLOCKED</div>
-                </a>
+                </Link>
             )}
         </div>
     )

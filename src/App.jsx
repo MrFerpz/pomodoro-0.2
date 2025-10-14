@@ -48,7 +48,7 @@ function App() {
             <Route path="fight" element={<FightPage coins={coins} updateCoins={setCoins} updateStats={setStats}/>}/>
             <Route path="shop" element={<ShopPage coins={coins} updateCoins={setCoins}/>}/>
             <Route path="shop/spin" element={<SpinPage/>}/>
-            <Route path="achievements" element={<AchievementsPage coins={coins}/>}/>
+            <Route path="achievements" element={<AchievementsPage/>}/>
             <Route path="profile" element={<ProfilePage stats={stats}/>}/>
             <Route path="daily" element={<DailyPage coins={coins} updateCoins={setCoins}/>}/>
           </Routes>
